@@ -1,0 +1,15 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm create:*)",
+      "Bash(npm install)",
+      "WebFetch(domain:www.linkedin.com)",
+      "Bash(dir public)",
+      "Bash(dir)",
+      "Bash(dir:*)",
+      "Read(//c/Users/boill/Downloads/**)"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}
